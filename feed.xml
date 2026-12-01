@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Noticias RSS</title>
+    <link>https://elpais.com/</link>
+    <description>Noticias y artículos de actualidad</description>
+    <language>es</language>
+    <lastBuildDate>Tue, 01 Dec 2026 08:00:00 +0100</lastBuildDate>
+
+    <item>
+      <title>Francis Halzen, ganador del Nobel de Física</title>
+      <link>https://elpais.com/ciencia/2026-12-01/francis-halzen-ganador-del-nobel-de-fisica-por-un-experimento-que-nunca-ha-visitado-no-seria-posible-ahora-es-demasiado-arriesgado.html</link>
+      <description>Un artículo sobre el físico Francis Halzen y el experimento IceCube.</description>
+      <pubDate>Tue, 01 Dec 2026 05:30:00 +0100</pubDate>
+      <guid>https://elpais.com/ciencia/2026-12-01/francis-halzen-ganador-del-nobel-de-fisica-por-un-experimento-que-nunca-ha-visitado-no-seria-posible-ahora-es-demasiado-arriesgado.html</guid>
+    </item>
+
+    <item>
+      <title>El Gobierno elimina la asfixia burocrática para la ciencia estratégica</title>
+      <link>https://elpais.com/ciencia/2026-11-20/el-gobierno-elimina-la-asfixia-burocratica-para-la-ciencia-estrategica-los-centros-podran-pagar-mas-a-sus-investigadores-y-comprar-mas-rapido.html</link>
+      <description>Una noticia sobre nuevas medidas para impulsar la investigación científica en España.</description>
+      <pubDate>Fri, 20 Nov 2026 15:27:00 +0100</pubDate>
+      <guid>https://elpais.com/ciencia/2026-11-20/el-gobierno-elimina-la-asfixia-burocratica-para-la-ciencia-estrategica-los-centros-podran-pagar-mas-a-sus-investigadores-y-comprar-mas-rapido.html</guid>
+    </item>
+
+  </channel>
+</rss>
